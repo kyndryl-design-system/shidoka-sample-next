@@ -9,11 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@kyndryl-design-system/shidoka-applications": "^2.20.0",
-    "@kyndryl-design-system/shidoka-charts": "^2.0.2",
-    "@kyndryl-design-system/shidoka-foundation": "^2.4.3",
-    "@kyndryl-design-system/shidoka-icons": "^2.4.0",
-    "next": "^15.3.2",
+    "@kyndryl-design-system/shidoka-applications": "^2.109.6",
+    "@kyndryl-design-system/shidoka-charts": "^2.10.2",
+    "@kyndryl-design-system/shidoka-foundation": "^2.8.17",
+    "@kyndryl-design-system/shidoka-icons": "^2.26.2",
+    "next": "^15.3.3",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "sass": "^1.69.4"
@@ -24,7 +24,10 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "eslint": "^8",
-    "eslint-config-next": "^15.2.4",
+    "eslint-config-next": "^15.3.3",
     "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
   }
 }
